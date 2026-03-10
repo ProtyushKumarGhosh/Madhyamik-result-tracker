@@ -1,7 +1,5 @@
 # Madhyamik-result-tracker
 
-# Madhyamik Result Tracker
-
 An Excel workbook I built to store and look up Madhyamik (WBBSE Class 10) 
 exam results for 200 students across multiple schools.
 
